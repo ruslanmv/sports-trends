@@ -2,7 +2,7 @@
   "product": "Ruslan Magana Sports Intelligence",
   "competition": "FIFA World Cup 2026",
   "source": "openfootball+thestatsapi",
-  "last_updated": "2026-12-04T21:45:13.709698+00:00",
+  "last_updated": "2026-12-05T03:14:43.082825+00:00",
   "matches": [
     {
       "match_id": "wcq-ita-nor",
@@ -11,7 +11,7 @@
       "group": "Group I",
       "home_team": "Italy",
       "away_team": "Norway",
-      "kickoff": "2026-12-06T20:45:00+00:00",
+      "kickoff": "2026-12-07T20:45:00+00:00",
       "neutral_venue": false,
       "host_advantage": true,
       "result_90": {
@@ -50,7 +50,7 @@
       "group": "CONMEBOL Table",
       "home_team": "Brazil",
       "away_team": "Colombia",
-      "kickoff": "2026-12-07T01:30:00+00:00",
+      "kickoff": "2026-12-08T01:30:00+00:00",
       "neutral_venue": false,
       "host_advantage": true,
       "result_90": {
