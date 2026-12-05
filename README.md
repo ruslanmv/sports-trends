@@ -14,7 +14,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
 
 <!-- UPDATED:START -->
-_Last updated: **2026-12-04 04:31 UTC** — refreshed automatically every day._
+_Last updated: **2026-12-05 12:13 UTC** — refreshed automatically every day._
 <!-- UPDATED:END -->
 
 </div>
@@ -34,7 +34,7 @@ _Last updated: **2026-12-04 04:31 UTC** — refreshed automatically every day._
 
 **Starting soon:**
 
-Australian Open (in 35d)
+Australian Open (in 34d)
 <!-- SEASON:END -->
 
 ---
