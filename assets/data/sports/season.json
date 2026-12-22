@@ -1,7 +1,7 @@
 {
   "product": "Ruslan Magana Sports Intelligence",
-  "last_updated": "2026-12-21T18:02:14.519859+00:00",
-  "today": "2026-12-21",
+  "last_updated": "2026-12-22T00:54:10.439852+00:00",
+  "today": "2026-12-22",
   "featured": {
     "key": "ucl",
     "name": "UEFA Champions League",
@@ -103,7 +103,7 @@
       "importance": 92,
       "emoji": "🎾",
       "start": "2027-01-08",
-      "starts_in_days": 18
+      "starts_in_days": 17
     }
   ]
 }
