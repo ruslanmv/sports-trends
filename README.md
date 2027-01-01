@@ -14,7 +14,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
 
 <!-- UPDATED:START -->
-_Last updated: **2026-12-31 11:17 UTC** — refreshed automatically every day._
+_Last updated: **2027-01-01 11:28 UTC** — refreshed automatically every day._
 <!-- UPDATED:END -->
 
 </div>
@@ -30,11 +30,11 @@ _Last updated: **2026-12-31 11:17 UTC** — refreshed automatically every day._
 
 **In season today:**
 
-⭐ UEFA Champions League · 🏴 Premier League · 🏀 NBA · 🇪🇸 La Liga · 🇮🇹 Serie A · 🇩🇪 Bundesliga · 🇫🇷 Ligue 1 · 🏀 EuroLeague
+⭐ UEFA Champions League · 🏴 Premier League · 🏀 NBA · 🇪🇸 La Liga · 🇮🇹 Serie A · 🇩🇪 Bundesliga · 🇫🇷 Ligue 1 · 🌍 Africa Cup of Nations
 
 **Starting soon:**
 
-Australian Open (in 8d) · World Cup Qualifiers (in 60d)
+Australian Open (in 7d) · World Cup Qualifiers (in 59d)
 <!-- SEASON:END -->
 
 ---
